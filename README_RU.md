@@ -28,3 +28,16 @@ Artisan's Sockets добавляет лёгкую Vanilla+ настройку с
 Помести ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
 
 Minecraft Java Edition **1.21.11** · Ванильный датапак · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
+
+## Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_artisans_sockets_forge.png" alt="Кристальная кузница и 5 самоцветов" width="100%" /><br/><sub>Кристальная кузница и 5 самоцветов</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_artisans_sockets_anvil.png" alt="Алтарь-наковальня инкрустации" width="100%" /><br/><sub>Алтарь-наковальня инкрустации</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_artisans_sockets_tooltip.png" alt="Тултип кирки с алмазной инкрустацией" width="100%" /><br/><sub>Тултип кирки с алмазной инкрустацией</sub></td>
+    <td></td>
+  </tr>
+</table>

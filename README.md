@@ -28,3 +28,16 @@ Artisan's Sockets adds lightweight Vanilla+ equipment customization. Combine a t
 Place the ZIP in `<world>/datapacks/`, then run `/reload`.
 
 Minecraft Java Edition **1.21.11** · Vanilla datapack · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
+
+## In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_artisans_sockets_forge.png" alt="Artisan's Sockets — Crystal Forge Hall" width="100%" /><br/><sub>Artisan's Sockets — Crystal Forge Hall</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_artisans_sockets_anvil.png" alt="Artisan's Sockets — Anvil Socketing Altar" width="100%" /><br/><sub>Artisan's Sockets — Anvil Socketing Altar</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_artisans_sockets_tooltip.png" alt="Artisan's Sockets — Diamond Socketed Pickaxe" width="100%" /><br/><sub>Artisan's Sockets — Diamond Socketed Pickaxe</sub></td>
+    <td></td>
+  </tr>
+</table>
