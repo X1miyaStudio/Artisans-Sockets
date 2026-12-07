@@ -1,8 +1,11 @@
-{
-  "function": "minecraft:set_components",
-  "components": {
-    "minecraft:custom_data": "{x1_sockets:{empty:0b,socketed:1b,armor:1b,diamond:1b,slot:\"feet\",gem_id:\"diamond\"}}",
-    "minecraft:lore": [
+[
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": "{x1_sockets:{empty:0b,socketed:1b,armor:1b,diamond:1b,slot:\"feet\",gem_id:\"diamond\"}}"
+  },
+  {
+    "function": "minecraft:set_lore",
+    "lore": [
       {
         "text": "Socket: Diamond Core",
         "color": "aqua",
@@ -14,22 +17,32 @@
         "italic": false
       }
     ],
-    "minecraft:attribute_modifiers": [
+    "mode": "append"
+  },
+  {
+    "function": "minecraft:set_attributes",
+    "modifiers": [
       {
-        "type": "minecraft:max_health",
-        "slot": "feet",
+        "attribute": "minecraft:max_health",
         "id": "x1_sockets:diamond_feet_health",
         "amount": 2.0,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "feet"
       },
       {
-        "type": "minecraft:armor_toughness",
-        "slot": "feet",
+        "attribute": "minecraft:armor_toughness",
         "id": "x1_sockets:diamond_feet_toughness",
         "amount": 1.0,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "feet"
       }
     ],
-    "minecraft:enchantment_glint_override": true
+    "replace": false
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantment_glint_override": true
+    }
   }
-}
+]
