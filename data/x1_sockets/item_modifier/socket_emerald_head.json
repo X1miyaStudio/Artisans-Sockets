@@ -1,8 +1,11 @@
-{
-  "function": "minecraft:set_components",
-  "components": {
-    "minecraft:custom_data": "{x1_sockets:{empty:0b,socketed:1b,armor:1b,emerald:1b,slot:\"head\",gem_id:\"emerald\"}}",
-    "minecraft:lore": [
+[
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": "{x1_sockets:{empty:0b,socketed:1b,armor:1b,emerald:1b,slot:\"head\",gem_id:\"emerald\"}}"
+  },
+  {
+    "function": "minecraft:set_lore",
+    "lore": [
       {
         "text": "Socket: Emerald Stride",
         "color": "green",
@@ -14,22 +17,32 @@
         "italic": false
       }
     ],
-    "minecraft:attribute_modifiers": [
+    "mode": "append"
+  },
+  {
+    "function": "minecraft:set_attributes",
+    "modifiers": [
       {
-        "type": "minecraft:safe_fall_distance",
-        "slot": "head",
+        "attribute": "minecraft:safe_fall_distance",
         "id": "x1_sockets:emerald_head_fall",
         "amount": 1.0,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "head"
       },
       {
-        "type": "minecraft:step_height",
-        "slot": "head",
+        "attribute": "minecraft:step_height",
         "id": "x1_sockets:emerald_head_step",
         "amount": 0.25,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "head"
       }
     ],
-    "minecraft:enchantment_glint_override": true
+    "replace": false
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantment_glint_override": true
+    }
   }
-}
+]

@@ -1,8 +1,11 @@
-{
-  "function": "minecraft:set_components",
-  "components": {
-    "minecraft:custom_data": "{x1_sockets:{empty:0b,socketed:1b,diamond:1b,gem_id:\"diamond\"}}",
-    "minecraft:lore": [
+[
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": "{x1_sockets:{empty:0b,socketed:1b,diamond:1b,gem_id:\"diamond\"}}"
+  },
+  {
+    "function": "minecraft:set_lore",
+    "lore": [
       {
         "text": "Socket: Diamond",
         "color": "aqua",
@@ -14,22 +17,32 @@
         "italic": false
       }
     ],
-    "minecraft:attribute_modifiers": [
+    "mode": "append"
+  },
+  {
+    "function": "minecraft:set_attributes",
+    "modifiers": [
       {
-        "type": "minecraft:attack_damage",
-        "slot": "mainhand",
+        "attribute": "minecraft:attack_damage",
         "id": "x1_sockets:diamond_tool_damage",
         "amount": 1.0,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "mainhand"
       },
       {
-        "type": "minecraft:mining_efficiency",
-        "slot": "mainhand",
+        "attribute": "minecraft:mining_efficiency",
         "id": "x1_sockets:diamond_tool_mining",
         "amount": 2.0,
-        "operation": "add_value"
+        "operation": "add_value",
+        "slot": "mainhand"
       }
     ],
-    "minecraft:enchantment_glint_override": true
+    "replace": false
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantment_glint_override": true
+    }
   }
-}
+]
