@@ -1,0 +1,48 @@
+[
+  {
+    "function": "minecraft:set_custom_data",
+    "tag": "{x1_sockets:{empty:0b,socketed:1b,lapis:1b,gem_id:\"lapis\"}}"
+  },
+  {
+    "function": "minecraft:set_lore",
+    "lore": [
+      {
+        "text": "Socket: Lapis",
+        "color": "blue",
+        "italic": false
+      },
+      {
+        "text": "+1 mining efficiency, +0.5 submerged mining while held",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "mode": "append"
+  },
+  {
+    "function": "minecraft:set_attributes",
+    "modifiers": [
+      {
+        "attribute": "minecraft:mining_efficiency",
+        "id": "x1_sockets:lapis_tool_mining",
+        "amount": 1.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "attribute": "minecraft:submerged_mining_speed",
+        "id": "x1_sockets:lapis_tool_submerged",
+        "amount": 0.5,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "replace": false
+  },
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+]

@@ -25,9 +25,10 @@ Artisan's Sockets adds lightweight Vanilla+ equipment customization. Combine a t
 
 ## Installation
 
-Place the ZIP in `<world>/datapacks/`, then run `/reload`.
+- **Datapack (`.zip`):** Place the ZIP in `<world>/datapacks/`, then run `/reload`.
+- **Mod (`.jar` — Fabric / NeoForge / Forge / Quilt):** Drop the universal JAR into your `mods/` folder.
 
-Minecraft Java Edition **1.21.11** · Vanilla datapack · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
+Minecraft Java Edition **1.21 – 26.4+** · Vanilla datapack & Universal Mod (Fabric / NeoForge / Forge / Quilt) · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
 
 ## In-Game Gallery
 

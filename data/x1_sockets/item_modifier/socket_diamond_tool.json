@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:attack_damage",
+        "attribute": "minecraft:generic.attack_damage",
         "id": "x1_sockets:diamond_tool_damage",
         "amount": 1.0,
         "operation": "add_value",
         "slot": "mainhand"
       },
       {
-        "attribute": "minecraft:mining_efficiency",
+        "attribute": "minecraft:player.mining_efficiency",
         "id": "x1_sockets:diamond_tool_mining",
         "amount": 2.0,
         "operation": "add_value",

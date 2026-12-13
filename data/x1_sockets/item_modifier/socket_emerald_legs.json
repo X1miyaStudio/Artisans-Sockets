@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:safe_fall_distance",
+        "attribute": "minecraft:generic.safe_fall_distance",
         "id": "x1_sockets:emerald_legs_fall",
         "amount": 1.0,
         "operation": "add_value",
         "slot": "legs"
       },
       {
-        "attribute": "minecraft:step_height",
+        "attribute": "minecraft:generic.step_height",
         "id": "x1_sockets:emerald_legs_step",
         "amount": 0.25,
         "operation": "add_value",

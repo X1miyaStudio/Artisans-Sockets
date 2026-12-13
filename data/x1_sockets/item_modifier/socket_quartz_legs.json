@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:armor_toughness",
+        "attribute": "minecraft:generic.armor_toughness",
         "id": "x1_sockets:quartz_legs_toughness",
         "amount": 1.0,
         "operation": "add_value",
         "slot": "legs"
       },
       {
-        "attribute": "minecraft:knockback_resistance",
+        "attribute": "minecraft:generic.knockback_resistance",
         "id": "x1_sockets:quartz_legs_knockback",
         "amount": 0.05,
         "operation": "add_value",

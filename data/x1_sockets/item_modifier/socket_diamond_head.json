@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:max_health",
+        "attribute": "minecraft:generic.max_health",
         "id": "x1_sockets:diamond_head_health",
         "amount": 2.0,
         "operation": "add_value",
         "slot": "head"
       },
       {
-        "attribute": "minecraft:armor_toughness",
+        "attribute": "minecraft:generic.armor_toughness",
         "id": "x1_sockets:diamond_head_toughness",
         "amount": 1.0,
         "operation": "add_value",

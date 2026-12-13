@@ -15,7 +15,7 @@
                 {
                   "condition": "minecraft:match_tool",
                   "predicate": {
-                    "predicates": {
+                    "sub_predicates": {
                       "minecraft:enchantments": [
                         {
                           "enchantments": "minecraft:silk_touch",
@@ -36,7 +36,7 @@
                 {
                   "condition": "minecraft:match_tool",
                   "predicate": {
-                    "predicates": {
+                    "sub_predicates": {
                       "minecraft:custom_data": "{x1_sockets:{auto_smelt:1b}}"
                     }
                   }

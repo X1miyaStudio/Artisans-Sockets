@@ -23,7 +23,7 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:movement_speed",
+        "attribute": "minecraft:generic.movement_speed",
         "id": "x1_sockets:amethyst_feet_speed",
         "amount": 0.03,
         "operation": "add_multiplied_base",

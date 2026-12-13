@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:oxygen_bonus",
+        "attribute": "minecraft:generic.oxygen_bonus",
         "id": "x1_sockets:lapis_chest_oxygen",
         "amount": 1.0,
         "operation": "add_value",
         "slot": "chest"
       },
       {
-        "attribute": "minecraft:submerged_mining_speed",
+        "attribute": "minecraft:player.submerged_mining_speed",
         "id": "x1_sockets:lapis_chest_submerged",
         "amount": 0.15,
         "operation": "add_value",

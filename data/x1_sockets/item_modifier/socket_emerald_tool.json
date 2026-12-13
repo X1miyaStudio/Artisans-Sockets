@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:block_interaction_range",
+        "attribute": "minecraft:player.block_interaction_range",
         "id": "x1_sockets:emerald_tool_block_reach",
         "amount": 1.5,
         "operation": "add_value",
         "slot": "mainhand"
       },
       {
-        "attribute": "minecraft:entity_interaction_range",
+        "attribute": "minecraft:player.entity_interaction_range",
         "id": "x1_sockets:emerald_tool_entity_reach",
         "amount": 1.0,
         "operation": "add_value",

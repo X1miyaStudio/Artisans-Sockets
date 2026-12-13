@@ -23,14 +23,14 @@
     "function": "minecraft:set_attributes",
     "modifiers": [
       {
-        "attribute": "minecraft:mining_efficiency",
+        "attribute": "minecraft:player.mining_efficiency",
         "id": "x1_sockets:lapis_tool_mining",
         "amount": 1.0,
         "operation": "add_value",
         "slot": "mainhand"
       },
       {
-        "attribute": "minecraft:submerged_mining_speed",
+        "attribute": "minecraft:player.submerged_mining_speed",
         "id": "x1_sockets:lapis_tool_submerged",
         "amount": 0.5,
         "operation": "add_value",

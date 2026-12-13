@@ -25,9 +25,10 @@ Artisan's Sockets добавляет лёгкую Vanilla+ настройку с
 
 ## Установка
 
-Помести ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
+- **Датапак (`.zip`):** Помести ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
+- **Мод (`.jar` — Fabric / NeoForge / Forge / Quilt):** Помести универсальный JAR в папку `mods/`.
 
-Minecraft Java Edition **1.21.11** · Ванильный датапак · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
+Minecraft Java Edition **1.21 – 26.4+** · Ванильный датапак и универсальный мод (Fabric / NeoForge / Forge / Quilt) · Namespace `x1_sockets` · All Rights Reserved · X1miyaStudio
 
 ## Галерея скриншотов
 
